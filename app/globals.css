@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: #0f172a;
+}
+
+@layer components {
+  .no-label {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-full bg-teal-50 text-teal-700 text-sm font-medium;
+  }
+
+  .no-card {
+    @apply bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-lg hover:border-teal-200 transition-all duration-300;
+  }
+
+  .no-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-teal-600 hover:bg-teal-700 text-white font-semibold
+      rounded-full transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5;
+  }
+
+  .no-btn-outline {
+    @apply inline-flex items-center justify-center gap-2 border-2 border-slate-200 bg-white text-slate-800
+      hover:border-teal-300 hover:bg-teal-50/50 font-semibold rounded-full transition-all duration-300;
+  }
+
+  .no-heading-gradient {
+    @apply bg-gradient-to-r from-teal-600 to-orange-500 bg-clip-text text-transparent;
+  }
+
+  .no-section-bg {
+    background: radial-gradient(circle at 15% 0%, rgba(20, 184, 166, 0.06), transparent 45%),
+      radial-gradient(circle at 85% 20%, rgba(249, 115, 22, 0.05), transparent 40%), #ffffff;
+  }
+}
