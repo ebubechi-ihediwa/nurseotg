@@ -4,8 +4,8 @@ import PageHero from "@/components/PageHero";
 import ContactForm from "./ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact — NurseOTG",
-  description: "Start a free consultation or reach out to the NurseOTG team.",
+  title: "Contact — Askia Health",
+  description: "Start a free consultation or reach out to the Askia Health team.",
 };
 
 export default function ContactPage() {
@@ -24,8 +24,8 @@ export default function ContactPage() {
           <div className="no-card p-6">
             <Mail className="w-5 h-5 text-teal-600 mb-3" />
             <div className="text-sm font-semibold text-slate-900 mb-1">Email us</div>
-            <a href="mailto:charles@nurseotghealth.com" className="text-sm text-slate-500 hover:text-teal-600">
-              charles@nurseotghealth.com
+            <a href="mailto:charles@askiahealth.com" className="text-sm text-slate-500 hover:text-teal-600">
+              charles@askiahealth.com
             </a>
           </div>
           <div className="no-card p-6">

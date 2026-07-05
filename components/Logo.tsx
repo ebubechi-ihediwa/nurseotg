@@ -8,7 +8,7 @@ export default function Logo() {
         <Heart className="w-5 h-5 text-white" fill="white" />
       </div>
       <span className="text-xl font-semibold text-slate-900">
-        NurseOTG <span className="text-slate-400 font-normal">health</span>
+        Askia <span className="text-slate-400 font-normal">Health</span>
       </span>
     </Link>
   );

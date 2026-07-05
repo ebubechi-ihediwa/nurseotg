@@ -4,7 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "NurseOTG - Healthcare That Feels Human Again",
+  title: "Askia Health - Healthcare That Feels Human Again",
   description:
     "AI-powered nurse chatbot for symptom checking, stress management, and mental health support. Available 24/7.",
 };

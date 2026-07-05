@@ -80,8 +80,8 @@ export default function Footer() {
         </div>
 
         <div className="mt-16 pt-8 border-t border-slate-200 flex flex-col items-center gap-2 text-center text-xs text-slate-500">
-          <p>&copy; 2026 NurseOTGhealth. All rights reserved. Not a substitute for professional medical advice.</p>
-          <p>Contact: charles@nurseotghealth.com &middot; Phone: +234 915 388 7067</p>
+          <p>&copy; 2026 Askia Health. All rights reserved. Not a substitute for professional medical advice.</p>
+          <p>Contact: charles@askiahealth.com &middot; Phone: +234 915 388 7067</p>
         </div>
       </div>
     </footer>

@@ -6,8 +6,8 @@ import Infrastructure from "@/components/Infrastructure";
 import ContactCTA from "@/components/ContactCTA";
 
 export const metadata: Metadata = {
-  title: "Features — NurseOTG",
-  description: "Symptom support, mental wellness, health insights, and doctor-ready reports — the NurseOTG feature set.",
+  title: "Features — Askia Health",
+  description: "Symptom support, mental wellness, health insights, and doctor-ready reports — the Askia Health feature set.",
 };
 
 export default function FeaturesPage() {

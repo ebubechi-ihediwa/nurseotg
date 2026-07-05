@@ -5,8 +5,8 @@ const team = [
     initials: "C",
     name: "Charles",
     role: "Founder & CEO",
-    bio: "Add a short bio here — background, relevant experience, and why you're building NurseOTG. A visible founder is one of the strongest trust signals on this page.",
-    email: "charles@nurseotghealth.com",
+    bio: "Add a short bio here — background, relevant experience, and why you're building Askia Health. A visible founder is one of the strongest trust signals on this page.",
+    email: "charles@askiahealth.com",
   },
 ];
 
@@ -16,7 +16,7 @@ export default function Team() {
       <div className="mb-16 max-w-2xl mx-auto text-center">
         <span className="no-label mb-4">Team</span>
         <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
-          The people behind NurseOTG
+          The people behind Askia Health
         </h2>
         <p className="text-slate-500 leading-relaxed">
           A visible team — with real names and backgrounds — is one of the

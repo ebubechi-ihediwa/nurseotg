@@ -9,7 +9,7 @@ const commitments = [
   {
     icon: ShieldAlert,
     title: "Not a diagnosis, ever",
-    body: "NurseOTG gives guidance and triage, never a diagnosis or prescription — high-risk symptoms are always routed to in-person care.",
+    body: "Askia Health gives guidance and triage, never a diagnosis or prescription — high-risk symptoms are always routed to in-person care.",
   },
   {
     icon: UserCheck,

@@ -2,15 +2,15 @@ import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — NurseOTG",
-  description: "How NurseOTG collects, uses, and protects your conversation and account data.",
+  title: "Privacy Policy — Askia Health",
+  description: "How Askia Health collects, uses, and protects your conversation and account data.",
 };
 
 const sections = [
   {
     title: "1. Introduction",
     body: [
-      "This policy explains how NurseOTG collects, uses, and protects data when you use our AI-powered symptom guidance and mental wellness platform.",
+      "This policy explains how Askia Health collects, uses, and protects data when you use our AI-powered symptom guidance and mental wellness platform.",
     ],
   },
   {
@@ -53,19 +53,19 @@ const sections = [
   {
     title: "7. Your rights",
     body: [
-      "You may request access to, correction of, or deletion of your data at any time by contacting us at charles@nurseotghealth.com.",
+      "You may request access to, correction of, or deletion of your data at any time by contacting us at charles@askiahealth.com.",
     ],
   },
   {
     title: "8. Compliance status",
     body: [
-      "NurseOTG is built with HIPAA-aligned security practices — encryption, access controls, and audit logging — from day one. We are formalizing full HIPAA compliance certification as we move out of private beta, and will update this section as that status changes.",
+      "Askia Health is built with HIPAA-aligned security practices — encryption, access controls, and audit logging — from day one. We are formalizing full HIPAA compliance certification as we move out of private beta, and will update this section as that status changes.",
     ],
   },
   {
     title: "9. Children's privacy",
     body: [
-      "NurseOTG is not directed at children under 16. We do not knowingly collect data from children.",
+      "Askia Health is not directed at children under 16. We do not knowingly collect data from children.",
     ],
   },
   {
@@ -76,7 +76,7 @@ const sections = [
   },
   {
     title: "11. Contact us",
-    body: ["Questions about this policy can be sent to charles@nurseotghealth.com."],
+    body: ["Questions about this policy can be sent to charles@askiahealth.com."],
   },
 ];
 

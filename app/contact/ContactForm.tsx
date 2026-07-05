@@ -14,8 +14,8 @@ export default function ContactForm() {
         <p className="text-sm text-slate-500">
           We&apos;ll get back to you within one business day. For anything
           urgent, email{" "}
-          <a href="mailto:charles@nurseotghealth.com" className="text-teal-600 hover:underline">
-            charles@nurseotghealth.com
+          <a href="mailto:charles@askiahealth.com" className="text-teal-600 hover:underline">
+            charles@askiahealth.com
           </a>
           .
         </p>

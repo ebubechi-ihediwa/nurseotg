@@ -4,7 +4,7 @@ const quotes = [
     name: "Sarah Chen",
     role: "Early access user",
     quote:
-      "I used to panic at 2am when my kids got sick. NurseOTG helped me understand their symptoms and decide whether we needed urgent care that night.",
+      "I used to panic at 2am when my kids got sick. Askia Health helped me understand their symptoms and decide whether we needed urgent care that night.",
   },
   {
     initials: "LT",

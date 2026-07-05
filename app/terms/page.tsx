@@ -2,51 +2,51 @@ import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 
 export const metadata: Metadata = {
-  title: "Terms of Service — NurseOTG",
-  description: "The terms governing use of the NurseOTG AI health guidance platform.",
+  title: "Terms of Service — Askia Health",
+  description: "The terms governing use of the Askia Health AI health guidance platform.",
 };
 
 const sections = [
   {
     title: "1. Acceptance of terms",
     body: [
-      "By accessing or using NurseOTG, you agree to these Terms of Service and to our Medical Disclaimer.",
+      "By accessing or using Askia Health, you agree to these Terms of Service and to our Medical Disclaimer.",
     ],
   },
   {
     title: "2. Description of service",
     body: [
-      "NurseOTG provides AI-powered conversational symptom guidance and mental wellness support. It is a decision-support tool and does not provide medical diagnosis, treatment, or emergency care. See our Medical Disclaimer for full detail.",
+      "Askia Health provides AI-powered conversational symptom guidance and mental wellness support. It is a decision-support tool and does not provide medical diagnosis, treatment, or emergency care. See our Medical Disclaimer for full detail.",
     ],
   },
   {
     title: "3. Eligibility",
     body: [
-      "You must be 16 or older to create an account. If you are using NurseOTG to support a minor, you are responsible for supervising that use.",
+      "You must be 16 or older to create an account. If you are using Askia Health to support a minor, you are responsible for supervising that use.",
     ],
   },
   {
     title: "4. Subscription and free plan",
     body: [
-      "NurseOTG offers a free forever plan with core features, and an optional premium subscription with additional features such as extended health insights and doctor-ready reports. You can cancel a paid subscription at any time.",
+      "Askia Health offers a free forever plan with core features, and an optional premium subscription with additional features such as extended health insights and doctor-ready reports. You can cancel a paid subscription at any time.",
     ],
   },
   {
     title: "5. User responsibilities",
     body: [
-      "You agree to use NurseOTG for personal health guidance only, and not to rely on it in place of professional care or emergency services.",
+      "You agree to use Askia Health for personal health guidance only, and not to rely on it in place of professional care or emergency services.",
     ],
   },
   {
     title: "6. Service availability",
     body: [
-      "We aim for high availability but do not guarantee uninterrupted access. NurseOTG is currently in private beta, and features may change as we refine the product.",
+      "We aim for high availability but do not guarantee uninterrupted access. Askia Health is currently in private beta, and features may change as we refine the product.",
     ],
   },
   {
     title: "7. Limitation of liability",
     body: [
-      "NurseOTG is a decision-support tool, not a medical provider. To the maximum extent permitted by law, we are not liable for outcomes resulting from reliance on NurseOTG guidance in place of professional medical care.",
+      "Askia Health is a decision-support tool, not a medical provider. To the maximum extent permitted by law, we are not liable for outcomes resulting from reliance on Askia Health guidance in place of professional medical care.",
     ],
   },
   {
@@ -67,7 +67,7 @@ const sections = [
   },
   {
     title: "11. Contact",
-    body: ["Questions about these terms can be sent to charles@nurseotghealth.com."],
+    body: ["Questions about these terms can be sent to charles@askiahealth.com."],
   },
 ];
 
